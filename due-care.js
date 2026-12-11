@@ -41,12 +41,7 @@ window.siteSearchIndex = [{"title":"Care in thought. Clarity in action.","url":"
   const style = document.createElement('style');
   style.textContent = `
 
-    header > .site-search-toggle{position:absolute;right:0;top:50%;transform:translateY(-50%);margin:0;border-radius:4px 0 0 4px}
-    @media(max-width:650px){header > .site-search-toggle{top:auto;bottom:8px;transform:none}}
 
-    .header-tools{display:flex;align-items:center;gap:10px;margin-left:auto;flex-shrink:0}
-    .header-tools .language-control{position:static!important;margin:0}
-    @media(max-width:650px){.header-tools{position:absolute;right:56px;bottom:8px;gap:8px}.header-tools .site-search-toggle{width:40px;height:40px}}
 
     .site-search-toggle{flex-shrink:0;display:grid;place-items:center;width:44px;height:44px;padding:10px;border:1px solid var(--line,#cbd2c3);border-radius:50%;background:transparent;color:var(--ink,#203d33);cursor:pointer}
     .site-search-toggle:hover{background:var(--light,#e7ebdf)}
@@ -74,29 +69,7 @@ window.siteSearchIndex = [{"title":"Care in thought. Clarity in action.","url":"
   trigger.setAttribute('aria-controls', 'site-search');
   trigger.innerHTML = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5" stroke-linecap="round"/></svg>';
   
-  function placeSearchBesideLanguage() {
-    const language = header.querySelector('.language-control');
-    if (!language) { header.append(trigger); return; }
-    let tools = header.querySelector('.header-tools');
-    if (!tools) {
-      tools = document.createElement('div');
-      tools.className = 'header-tools';
-      header.insertBefore(tools, language);
-    }
-    tools.append(language);
-    header.closest('header').append(trigger);
-    const alignToPageEdge = () => {
-      const gap = Math.max(0, document.documentElement.clientWidth - header.getBoundingClientRect().right - 16);
-      tools.style.setProperty('--search-edge-offset', gap + 'px');
-    };
-    alignToPageEdge();
-    window.addEventListener('resize', alignToPageEdge);
-  }
-  if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', placeSearchBesideLanguage, { once: true });
-  } else {
-    placeSearchBesideLanguage();
-  }
+  header.insertBefore(trigger, header.querySelector('.menu-toggle'));
   const panel = document.createElement('dialog');
   panel.id = 'site-search';
   panel.className = 'site-search-dialog';
