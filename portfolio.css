@@ -1,0 +1,31 @@
+/* Professional experience cards for the Projects section. */
+.portfolio-label{display:flex;justify-content:space-between;align-items:center;gap:16px;border-top:1px solid var(--line);padding-top:22px;margin-bottom:22px}
+.portfolio-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;align-items:start}
+.portfolio-card{padding:32px;border:1px solid var(--line);border-top:2px solid var(--copper);border-radius:5px;background:var(--white);min-width:0;transition:border-color .18s ease}
+.portfolio-card:hover{border-color:#8f6b4e}
+.portfolio-category{display:flex;gap:14px;align-items:center;font-size:11px;letter-spacing:.09em;text-transform:uppercase;color:var(--copper);line-height:1.7}
+.portfolio-category span{font-family:Georgia,serif;font-size:17px;letter-spacing:0}
+.portfolio-card h3{font-family:'Instrument Serif',Georgia,serif;font-size:clamp(30px,3vw,42px);font-weight:400;line-height:1.12;letter-spacing:-.03em;margin:22px 0;min-height:94px}
+.portfolio-role{min-height:56px;font-size:13px;line-height:1.6;margin-bottom:18px}
+.portfolio-role strong,.portfolio-role span{display:block}
+.portfolio-role span{color:var(--muted);margin-top:3px}
+.portfolio-card>p:not(.portfolio-role){font-size:15px;color:var(--muted);line-height:1.75;min-height:80px}
+.portfolio-tags{display:flex;gap:7px;flex-wrap:wrap;list-style:none;padding:0;margin:24px 0}
+.portfolio-tags li{font-size:11px;line-height:1.6;color:var(--muted);border:1px solid var(--line);border-radius:20px;padding:5px 10px}
+.portfolio-details{border-top:1px solid var(--line);padding-top:16px}
+.portfolio-details summary{display:flex;justify-content:space-between;gap:16px;align-items:center;min-height:44px;font-size:13px;font-weight:600;cursor:pointer;list-style:none}
+.portfolio-details summary::-webkit-details-marker{display:none}
+.portfolio-details summary span{color:var(--copper);font-size:20px;transition:transform .18s ease}
+.portfolio-details[open] summary span{transform:rotate(90deg)}
+.portfolio-details summary:hover{color:var(--copper)}
+.portfolio-details summary:focus-visible{outline:2px solid var(--copper);outline-offset:5px}
+.portfolio-details>div{padding-top:16px}
+.portfolio-details>div p{font-size:14px;line-height:1.8;color:var(--muted)}
+.portfolio-context{margin:22px 0 42px;max-width:760px}
+.portfolio-progress{display:flex;justify-content:space-between;gap:36px;align-items:center;padding:32px;border:1px solid var(--line);border-left:3px solid var(--copper);background:var(--surface);border-radius:4px}
+.portfolio-progress-label{display:inline-block;font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--copper)}
+.portfolio-progress h3{font-family:Georgia,serif;font-size:30px;font-weight:400;margin:12px 0}
+.portfolio-progress p{font-size:14px;color:var(--muted);max-width:600px;margin:0}
+.portfolio-progress>a{white-space:nowrap;min-height:44px;display:inline-flex;align-items:center;gap:12px}
+@media(max-width:650px){.portfolio-label{align-items:flex-start;flex-direction:column;gap:8px}.portfolio-grid{grid-template-columns:1fr;gap:18px}.portfolio-card{padding:24px}.portfolio-card h3{font-size:34px;min-height:0}.portfolio-role,.portfolio-card>p:not(.portfolio-role){min-height:0}.portfolio-progress{flex-direction:column;align-items:flex-start;padding:24px;gap:20px}.portfolio-category{font-size:10px;letter-spacing:.06em}}
+@media(prefers-reduced-motion:reduce){.portfolio-card,.portfolio-details summary span{transition:none}}
