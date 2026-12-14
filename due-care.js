@@ -40,6 +40,13 @@ window.siteSearchIndex = [{"title":"Care in thought. Clarity in action.","url":"
   if (!header || !window.siteSearchIndex) return;
   const style = document.createElement('style');
   style.textContent = `
+    .site-search-toggle{margin-left:auto}
+    @media(max-width:650px){
+      .header-inner{position:relative;min-height:128px;padding:14px 0 59px}
+      .header-inner .menu-toggle{margin-left:auto}
+      .header-inner .site-search-toggle{position:absolute;right:0;bottom:8px;margin:0}
+    }
+
 
 
 
@@ -69,7 +76,7 @@ window.siteSearchIndex = [{"title":"Care in thought. Clarity in action.","url":"
   trigger.setAttribute('aria-controls', 'site-search');
   trigger.innerHTML = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5" stroke-linecap="round"/></svg>';
   
-  header.insertBefore(trigger, header.querySelector('.menu-toggle'));
+  header.append(trigger);
   const panel = document.createElement('dialog');
   panel.id = 'site-search';
   panel.className = 'site-search-dialog';
