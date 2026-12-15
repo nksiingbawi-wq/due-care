@@ -43,7 +43,9 @@
 .portfolio-employer{display:flex;align-items:center;gap:18px;min-height:88px;margin:0 0 20px}
 .portfolio-org-logo{display:flex;align-items:center;justify-content:center;flex:0 0 148px;height:88px;padding:12px;background:#fff;border:1px solid #d8d8d8;border-radius:4px;box-sizing:border-box}
 .portfolio-org-logo img{display:block;width:100%;height:100%;object-fit:contain}
-.portfolio-org-logo--acted{background:#11120f;border-color:var(--line)}
+.portfolio-org-logo--ifrc img{transform:scale(1.15)}
+.portfolio-org-logo--acted img{max-width:116px}
+.portfolio-org-logo--solidarites img{max-width:100px}
 .portfolio-employer .portfolio-role{min-height:0;min-width:0;margin:0}
 @media(max-width:650px){.portfolio-employer{gap:14px}.portfolio-org-logo{flex-basis:112px;height:78px;padding:10px}.portfolio-employer .portfolio-role{font-size:12px}}
 @media(max-width:360px){.portfolio-employer{align-items:flex-start;flex-direction:column;gap:12px}.portfolio-org-logo{flex-basis:auto;width:124px}}
