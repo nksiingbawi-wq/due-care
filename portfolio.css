@@ -39,13 +39,13 @@
 .portfolio-work-page .portfolio-tags{margin:16px 0 34px}
 .portfolio-work-page .portfolio-tags li{font-size:13px;padding:7px 12px}
 
-/* Original organisation logos identify the employed roles listed in the cards. */
-.portfolio-employer{display:flex;align-items:center;gap:18px;min-height:88px;margin:0 0 20px}
-.portfolio-org-logo{display:flex;align-items:center;justify-content:center;flex:0 0 148px;height:88px;padding:12px;background:#fff;border:1px solid #d8d8d8;border-radius:4px;box-sizing:border-box}
-.portfolio-org-logo img{display:block;width:100%;height:100%;object-fit:contain}
-.portfolio-org-logo--ifrc img{transform:scale(1.15)}
-.portfolio-org-logo--acted img{max-width:116px}
-.portfolio-org-logo--solidarites img{max-width:100px}
-.portfolio-employer .portfolio-role{min-height:0;min-width:0;margin:0}
-@media(max-width:650px){.portfolio-employer{gap:14px}.portfolio-org-logo{flex-basis:112px;height:78px;padding:10px}.portfolio-employer .portfolio-role{font-size:12px}}
-@media(max-width:360px){.portfolio-employer{align-items:flex-start;flex-direction:column;gap:12px}.portfolio-org-logo{flex-basis:auto;width:124px}}
+/* Compact, unframed employer marks sit above each experience title. */
+.portfolio-card-heading{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:52px;margin-bottom:20px}
+.portfolio-card-heading .portfolio-category{flex:1;min-width:0;gap:10px}
+.portfolio-org-logo{display:flex;align-items:center;justify-content:flex-end;flex:0 0 112px;height:52px}
+.portfolio-org-logo img{display:block;width:112px;height:52px;object-fit:contain}
+.portfolio-org-logo--solidarites img{width:72px}
+.portfolio-card .portfolio-role{min-height:56px;margin:0 0 18px}
+.portfolio-card-heading+h3{margin-top:0}
+@media(max-width:650px){.portfolio-card-heading{gap:12px;min-height:48px;margin-bottom:18px}.portfolio-org-logo{flex-basis:96px;height:48px}.portfolio-org-logo img{width:96px;height:48px}.portfolio-org-logo--solidarites img{width:68px}.portfolio-card .portfolio-role{min-height:0}}
+@media(max-width:360px){.portfolio-card-heading{align-items:flex-start;flex-direction:column;gap:12px}.portfolio-org-logo{flex-basis:auto;justify-content:flex-start}.portfolio-org-logo img{object-position:left center}}
