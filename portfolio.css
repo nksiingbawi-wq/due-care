@@ -39,13 +39,11 @@
 .portfolio-work-page .portfolio-tags{margin:16px 0 34px}
 .portfolio-work-page .portfolio-tags li{font-size:13px;padding:7px 12px}
 
-/* Compact, unframed employer marks sit above each experience title. */
-.portfolio-card-heading{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:52px;margin-bottom:20px}
-.portfolio-card-heading .portfolio-category{flex:1;min-width:0;gap:10px}
-.portfolio-org-logo{display:flex;align-items:center;justify-content:flex-end;flex:0 0 112px;height:52px}
-.portfolio-org-logo img{display:block;width:112px;height:52px;object-fit:contain}
-.portfolio-org-logo--solidarites img{width:72px}
-.portfolio-card .portfolio-role{min-height:56px;margin:0 0 18px}
-.portfolio-card-heading+h3{margin-top:0}
-@media(max-width:650px){.portfolio-card-heading{gap:12px;min-height:48px;margin-bottom:18px}.portfolio-org-logo{flex-basis:96px;height:48px}.portfolio-org-logo img{width:96px;height:48px}.portfolio-org-logo--solidarites img{width:68px}.portfolio-card .portfolio-role{min-height:0}}
-@media(max-width:360px){.portfolio-card-heading{align-items:flex-start;flex-direction:column;gap:12px}.portfolio-org-logo{flex-basis:auto;justify-content:flex-start}.portfolio-org-logo img{object-position:left center}}
+/* Employer logos are shown only on the dedicated contribution pages. */
+.portfolio-work-identity{display:flex;align-items:center;gap:20px;margin:24px 0 28px}
+.portfolio-work-logo{display:flex;align-items:center;justify-content:flex-start;flex:0 0 140px;height:68px}
+.portfolio-work-logo img{display:block;width:140px;height:68px;object-fit:contain;object-position:left center}
+.portfolio-work-logo--solidarites img{width:96px}
+.portfolio-work-page .portfolio-work-identity .portfolio-role{margin:0;min-height:0;min-width:0}
+@media(max-width:650px){.portfolio-work-identity{gap:16px}.portfolio-work-logo{flex-basis:112px;height:56px}.portfolio-work-logo img{width:112px;height:56px}.portfolio-work-logo--solidarites img{width:80px}}
+@media(max-width:360px){.portfolio-work-identity{align-items:flex-start;flex-direction:column;gap:12px}.portfolio-work-logo{flex-basis:auto}}
