@@ -39,11 +39,12 @@
 .portfolio-work-page .portfolio-tags{margin:16px 0 34px}
 .portfolio-work-page .portfolio-tags li{font-size:13px;padding:7px 12px}
 
-/* Employer logos are shown only on the dedicated contribution pages. */
+/* Consistent presentation with optical sizing for each original logo. */
 .portfolio-work-identity{display:flex;align-items:center;justify-content:space-between;gap:32px;margin:28px 0 32px}
-.portfolio-work-logo{display:flex;align-items:center;justify-content:flex-end;flex:0 0 220px;height:104px;margin-left:auto}
-.portfolio-work-logo img{display:block;width:220px;height:104px;object-fit:contain;object-position:right center}
-.portfolio-work-logo--solidarites img{width:148px}
+.portfolio-work-logo{display:flex;align-items:center;justify-content:flex-end;flex:0 0 220px;width:220px;height:104px;margin-left:auto}
+.portfolio-work-logo img{display:block;width:190px;height:88px;max-width:100%;object-fit:contain;object-position:right center}
+.portfolio-work-logo--ifrc img{width:216px}
+.portfolio-work-logo--solidarites img{width:100px}
 .portfolio-work-page .portfolio-work-identity .portfolio-role{flex:1;margin:0;min-height:0;min-width:0}
-@media(max-width:650px){.portfolio-work-identity{gap:20px}.portfolio-work-logo{flex-basis:160px;height:80px}.portfolio-work-logo img{width:160px;height:80px}.portfolio-work-logo--solidarites img{width:114px}}
-@media(max-width:480px){.portfolio-work-identity{align-items:stretch;flex-direction:column;gap:18px}.portfolio-work-logo{align-self:flex-end;flex-basis:auto;width:180px;height:88px}.portfolio-work-logo img{width:180px;height:88px}.portfolio-work-logo--solidarites img{width:126px}}
+@media(max-width:650px){.portfolio-work-identity{gap:20px}.portfolio-work-logo{flex-basis:180px;width:180px;height:96px}.portfolio-work-logo img{width:156px;height:72px}.portfolio-work-logo--ifrc img{width:176px}.portfolio-work-logo--solidarites img{width:82px}}
+@media(max-width:480px){.portfolio-work-identity{align-items:stretch;flex-direction:column;gap:18px}.portfolio-work-logo{align-self:flex-end;flex-basis:auto}}
