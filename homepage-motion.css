@@ -1,19 +1,27 @@
-/* A faster, repeating zoom in behind the original homepage logo. */
+/* Overlapping zoom layers keep the artwork moving through every restart. */
 .studio-art{background-image:none}
-.studio-art::before{content:"";position:absolute;inset:-10%;z-index:-1;background:#221c17 url("duecare-studio-contours.svg") center/cover no-repeat;pointer-events:none}
+.studio-art::before,.studio-art::after{content:"";position:absolute;inset:-10%;background:#221c17 url("duecare-studio-contours.svg") center/cover no-repeat;pointer-events:none}
+.studio-art::before{z-index:-2}
+.studio-art::after{z-index:-1;opacity:0}
 .studio-art-logo{z-index:1}
-.studio-motion-toggle{position:absolute;top:12px;right:12px;z-index:2;display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;padding:0;border:1px solid #786048;border-radius:50%;background:#11120fe6;color:var(--paper);cursor:pointer}
+.studio-motion-toggle{position:absolute;top:12px;right:12px;z-index:2;display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;padding:0;border:1px solid #786048;border-radius:50%;background:#11120fe6;color:var(--paper);cursor:pointer;opacity:0;pointer-events:none}
 .studio-motion-toggle[hidden]{display:none}
+.studio-motion-toggle:focus-visible{opacity:1;pointer-events:auto}
 .studio-motion-toggle:hover{background:#32271e;border-color:var(--copper);color:var(--copper)}
 .studio-motion-toggle svg{display:block;width:16px;height:16px;fill:currentColor;pointer-events:none}
 .studio-motion-toggle .studio-motion-play{display:none}
 .studio-motion-toggle[data-state="paused"] .studio-motion-pause{display:none}
 .studio-motion-toggle[data-state="paused"] .studio-motion-play{display:block}
 @media(prefers-reduced-motion:no-preference){
- .studio-art.is-animated::before{animation:studio-contour-zoom-in 4s linear infinite}
- .studio-art.is-animated.is-paused::before{animation-play-state:paused}
+ .studio-art.is-animated::before{animation:studio-contour-zoom-in 8s linear infinite}
+ .studio-art.is-animated::after{animation:studio-contour-zoom-in 8s linear -4s infinite,studio-contour-blend 8s ease-in-out -4s infinite}
+ .studio-art.is-animated.is-paused::before,.studio-art.is-animated.is-paused::after{animation-play-state:paused}
 }
 @keyframes studio-contour-zoom-in{
  from{transform:scale(1)}
- to{transform:scale(1.18)}
+ to{transform:scale(1.36)}
+}
+@keyframes studio-contour-blend{
+ 0%,5%,95%,100%{opacity:0}
+ 45%,55%{opacity:1}
 }
