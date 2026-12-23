@@ -1,4 +1,4 @@
-/* Moving contours behind the original homepage logo. */
+/* A gentle, centred zoom behind the original homepage logo. */
 .studio-art{background-image:none}
 .studio-art::before{content:"";position:absolute;inset:-10%;z-index:-1;background:#221c17 url("duecare-studio-contours.svg") center/cover no-repeat;pointer-events:none}
 .studio-art-logo{z-index:1}
@@ -10,10 +10,10 @@
 .studio-motion-toggle[data-state="paused"] .studio-motion-pause{display:none}
 .studio-motion-toggle[data-state="paused"] .studio-motion-play{display:block}
 @media(prefers-reduced-motion:no-preference){
- .studio-art.is-animated::before{animation:studio-contour-flow 18s ease-in-out infinite}
+ .studio-art.is-animated::before{animation:studio-contour-zoom 18s ease-in-out infinite}
  .studio-art.is-animated.is-paused::before{animation-play-state:paused}
 }
-@keyframes studio-contour-flow{
- 0%,100%{transform:translate3d(-1.5%,-1%,0) rotate(-2deg) scale(1.02)}
- 50%{transform:translate3d(1.5%,1%,0) rotate(2deg) scale(1.08)}
+@keyframes studio-contour-zoom{
+ 0%,100%{transform:scale(1)}
+ 50%{transform:scale(1.18)}
 }
