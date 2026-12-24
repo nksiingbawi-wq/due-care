@@ -1,0 +1,3 @@
+/* Preserve the complete supplied artwork, including its title and caption. */
+.studio-hero-figure{width:100%;min-width:0;margin:0;padding:0;border:0}
+.studio-hero-image{display:block;width:100%;height:auto;max-width:100%;border-radius:4px}
